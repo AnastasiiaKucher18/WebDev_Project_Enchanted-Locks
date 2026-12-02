@@ -170,10 +170,8 @@ body {
 }
 
 
-/* =========================
-   DESKTOP
-   More than 1024px
-========================= */
+/* DESKTOP
+   More than 1024px*/
 
 @media (min-width: 1025px) {
 
@@ -192,10 +190,8 @@ body {
 }
 
 
-/* =========================
-   TABLET
-   600px - 1024px
-========================= */
+/* TABLET
+   600px - 1024px*/
 
 @media (min-width: 600px) and (max-width: 1024px) {
 
@@ -222,10 +218,8 @@ body {
 }
 
 
-/* =========================
-   MOBILE
-   Below 600px
-========================= */
+/* MOBILE
+   Below 600px*/
 
 @media (max-width: 599px) {
 
@@ -279,5 +273,113 @@ body {
     * {
         animation: none !important;
         transition: none !important;
+    }
+}
+
+
+/* =========================
+   CONTACT PAGE
+========================= */
+
+.contact-container {
+    width: 90%;
+    max-width: 650px;
+    margin: 40px auto;
+}
+
+.contact-card {
+    background-color: darksalmon;
+    padding: 30px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    animation: fadeIn 0.8s ease;
+}
+
+.contact-card h2 {
+    text-align: center;
+    color: #6b705c;
+}
+
+.contact-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-card label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.contact-card input,
+.contact-card select,
+.contact-card textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #b5838d;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-card input:focus,
+.contact-card select:focus,
+.contact-card textarea:focus {
+    outline: 2px solid #6b705c;
+    border-color: #6b705c;
+}
+
+.submit-btn {
+    background-color: #b5838d;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #6b705c;
+    transform: translateY(-2px);
+}
+
+#formMessage {
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Contact page - Mobile */
+
+@media (max-width: 599px) {
+
+    .contact-container {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .contact-card {
+        padding: 18px;
+    }
+
+    .contact-card input,
+    .contact-card select,
+    .contact-card textarea {
+        font-size: 16px;
+    }
+}
+
+/* Contact page - Tablet */
+
+@media (min-width: 600px) and (max-width: 1024px) {
+
+    .contact-container {
+        width: 85%;
+    }
+
+    .contact-card {
+        padding: 25px;
     }
 }
